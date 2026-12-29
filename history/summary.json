@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 727,
-    "timeDay": 500,
+    "time": 724,
+    "timeDay": 522,
     "timeWeek": 435,
     "timeMonth": 1082,
-    "timeYear": 727,
+    "timeYear": 724,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mail-list.astrana.org.ico",
     "slug": "mailing-list-signup",
     "status": "up",
-    "uptime": "99.03%",
+    "uptime": "99.05%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.69%",
-    "uptimeYear": "99.03%",
-    "time": 951,
-    "timeDay": 534,
-    "timeWeek": 494,
+    "uptimeYear": "99.05%",
+    "time": 945,
+    "timeDay": 510,
+    "timeWeek": 477,
     "timeMonth": 1083,
-    "timeYear": 951,
+    "timeYear": 945,
     "dailyMinutesDown": {
       "2026-11-03": 410,
       "2026-12-16": 575
@@ -49,11 +49,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 757,
-    "timeDay": 713,
-    "timeWeek": 660,
+    "time": 756,
+    "timeDay": 721,
+    "timeWeek": 661,
     "timeMonth": 987,
-    "timeYear": 757,
+    "timeYear": 756,
     "dailyMinutesDown": {}
   }
 ]
